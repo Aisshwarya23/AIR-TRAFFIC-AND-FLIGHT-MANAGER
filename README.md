@@ -5,7 +5,7 @@
 The Air Traffic and Flight Manager is a Java based dashboard application developed using Java Swing and MySQL.
 It provides an interactive dashboard to manage flight operations, including flight registration, viewing flight details, and fuel management.
 
-This project demonstrates GUI development, database connectivity (JDBC), and structured software design for real-world aviation management scenarios.
+This project demonstrates GUI development, database connectivity (JDBC), and structured software design for real-world aviation management scenarios for protection from crashing,updates on delays and rescheduling flights at time of emergency.
 
 
 🛠️ Technologies Used
